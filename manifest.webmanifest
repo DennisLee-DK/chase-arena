@@ -1,0 +1,15 @@
+{
+  "name": "체이스 아레나 — 20초 술래잡기",
+  "short_name": "체이스 아레나",
+  "description": "장애물 아레나에서 펼치는 1:1 20초 술래잡기 모바일 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
